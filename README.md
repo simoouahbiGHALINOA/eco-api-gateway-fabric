@@ -1,5 +1,7 @@
-# Juliana Conde
+# ECO-SYS API Gateway Fabric
 
-![ Juliana Conde ](https://github.com/julianaconde.png?size=200)
+**Domain:** Cloud and system architecture
 
-GitHub profile: https://github.com/julianaconde
+**Project concept:** Define modular service boundaries, API contracts, event flows, observability, and deployment patterns.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
