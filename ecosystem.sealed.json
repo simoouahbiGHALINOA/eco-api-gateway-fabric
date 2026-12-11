@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-api-gateway-fabric",
+  "iv": "_1HCMCgh1lPQPdFd",
+  "authTag": "qaK4e5vUWxPROoHsqEX9hQ",
+  "ciphertext": "Ahy1B1RE0wwEPWmABGDpJ3bDMK3khz7bN6IwBn6q7alP-fQjXHbQsqc5JEvx-m_R3iYEHNKm4gLb8m4EWUXl38GAHuEw6gIDI5xwZb3yn5yIbOQXJ3TnfqjfVWZLhxfEJ8CXExGilBUt2rMFS8N6ULoxn1a-xHf8bPTahqBG1VbtNWsVSRnREQRggVTd7bFwWNcq_615PDOKEXX1T6fbHxW5PCSR_axklbDOPz1TXpx5vSvZNSlFlRW2jsNfGilGqU2ineNkgEU4k73YV0OTYzZ36DwO1aLO_SMyzNbZc81nRkyP2dOFq6hdgrdhndIAXjk9xwCzz-WWRsaBz6Bkyv3IzR5371xSIJVrJ_IvTx8PrErbK4mg1TbWFscK7XUahw_Jk-apidlJIcC4ZFKetklPfgJU4_uLaRGZqoOVWY7-sIfKF9tk3c9xWti_mHDki7QqomX8hf26jIZihF60ydArR4PkboDihDOF5I8gDS-J1-I2EQLHD5XEy6sdGTlaE9tIczNrmaP-VhajSer4dN3Wej3IcRp5kiZz3BrsobA9coYwGtHAQVNTFrasQ5OLj03XL-VjMH6aTSt3nLyLLVtOPt_1Feji80fYxFKWRv3cxWpKxfTZz4XIF_tGDoYuQY8VYxM0nzE_83k-48w4ff3uHeD6BZ_EET5grcgNmEb2b-G_X2_MAQHp9ykCMAVyNrH-A3R8t6wi9iT3Nhc-Hkc7T9QwOeXCX7rD4c1sOtNQDaNTfc50Zw",
+  "encryptedAt": "2026-12-11T05:12:11.999Z"
+}
